@@ -4,7 +4,7 @@ title: "Anthropic killed Tool calling"
 channel: "AI Jason"
 topic: "ai-llms"
 published_date: "2026-02-22"
-ingested_date: "2026-11-11"
+ingested_date: "2026-12-01"
 source: "youtube"
 youtube_url: "https://youtube.com/watch?v=3wglqgskzjQ"
 duration: 849

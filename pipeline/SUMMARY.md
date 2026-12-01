@@ -1,6 +1,6 @@
 # Jarvis Activity Summary
 
-> Last sync: 2026-11-30 15:00 UTC
+> Last sync: 2026-12-01 06:32 UTC
 
 ## This Run
 
@@ -12,6 +12,7 @@
 ### New Transcripts
 | Title | Channel | Topic |
 |---|---|---|
+| Anthropic killed Tool calling | AI Jason | ai-llms |
 | Codex Runs My Inbox Now | Every | ai-llms |
 | Booming Jobs Report, Plummeting Market: What's Going On? | ITK With Cathie Wood | ARK Invest | finance-investing |
 | I Turn My Paycheck Into Cash Flow (Here’s How) | Paycheck To Portfolio | finance-investing |
@@ -242,7 +243,6 @@
 | Atlassian CEO on the SaaS Apocalypse, AI Agents & What Comes Next | a16z | ai-llms |
 | Atlassian CEO on the SaaS Apocalypse, AI Agents & What Comes Next | a16z | ai-llms |
 | Atlassian CEO on the SaaS Apocalypse, AI Agents & What Comes Next | a16z | ai-llms |
-| Anthropic killed Tool calling | AI Jason | ai-llms |
 | Anthropic Just Revealed Where Coding Is Heading | Ray Amjad | ai-llms |
 | Anthropic Just Dropped the Feature Everyone Asked For | Ray Amjad | ai-llms |
 | Anthropic Just Dropped a New Kind of Subagent | Ray Amjad | ai-llms |
@@ -471,5 +471,6 @@
 
 | Date | New |
 |---|---|
+| 2026-12-01 | 1 |
 | 2026-11-26 | 2 |
 
