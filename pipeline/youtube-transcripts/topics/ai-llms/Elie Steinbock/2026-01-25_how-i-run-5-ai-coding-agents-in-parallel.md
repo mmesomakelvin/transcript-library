@@ -4,7 +4,7 @@ title: "How I Run 5 AI Coding Agents in Parallel"
 channel: "Elie Steinbock"
 topic: "ai-llms"
 published_date: "2026-01-25"
-ingested_date: "2026-09-05"
+ingested_date: "2026-12-05"
 source: "youtube"
 youtube_url: "https://youtube.com/watch?v=b06w8JoOoRc"
 duration: 486

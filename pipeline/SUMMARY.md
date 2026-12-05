@@ -1,6 +1,6 @@
 # Jarvis Activity Summary
 
-> Last sync: 2026-12-04 16:44 UTC
+> Last sync: 2026-12-05 02:19 UTC
 
 ## This Run
 
@@ -12,6 +12,7 @@
 ### New Transcripts
 | Title | Channel | Topic |
 |---|---|---|
+| How I Run 5 AI Coding Agents in Parallel | Elie Steinbock | ai-llms |
 | Anthropic killed Tool calling | AI Jason | ai-llms |
 | Codex Runs My Inbox Now | Every | ai-llms |
 | Booming Jobs Report, Plummeting Market: What's Going On? | ITK With Cathie Wood | ARK Invest | finance-investing |
@@ -293,7 +294,6 @@
 | Anthropic's CCA Exam as a Field-Guide for Agentic Engineering — Frank Coyle, UC Berkeley | AI Engineer | ai-llms |
 | How to Set Up OpenClaw (Clawdbot) Without Getting Hacked: Isolation + Least Privilege + Firewall | ZioSec | hardware-homelab |
 | How I Turned Claude Code Into My Dev Team | Kenny Liao | ai-llms |
-| How I Run 5 AI Coding Agents in Parallel | Elie Steinbock | ai-llms |
 | 20 minutes is all it takes to learn AI | Caleb Curry | ai-llms |
 | Second brain setup for doing | Eero Alvar | ai-llms |
 | Claude Skills: Build Your First AI Marketing Team in 16 Minutes (Claude Code) | Grace Leung | ai-llms |
@@ -471,5 +471,6 @@
 
 | Date | New |
 |---|---|
+| 2026-12-05 | 1 |
 | 2026-12-01 | 1 |
 
