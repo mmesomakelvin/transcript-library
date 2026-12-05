@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-05T13:02:32",
-  "total_files": 442,
-  "total_chunks": 188,
+  "generated": "2026-12-05T22:40:15",
+  "total_files": 445,
+  "total_chunks": 191,
   "files": [
     {
       "path": "topics/finance-investing/Aswath Damodaran/2026-03-24_session-1-of-42-introduction-to-investment-philosophies.md",
@@ -921,6 +921,30 @@
       "word_count": 4599,
       "chunk": null,
       "total_chunks": null,
+      "embedding_ready": true
+    },
+    {
+      "path": "topics/software-engineering/IndyDevDan/2026-02-23_the-pi-coding-agent-the-only-real-claude-code-competitor_part-02.md",
+      "video_id": "f8cfH5XX-XU",
+      "word_count": 3999,
+      "chunk": 2,
+      "total_chunks": 3,
+      "embedding_ready": true
+    },
+    {
+      "path": "topics/software-engineering/IndyDevDan/2026-02-23_the-pi-coding-agent-the-only-real-claude-code-competitor_part-01.md",
+      "video_id": "f8cfH5XX-XU",
+      "word_count": 3992,
+      "chunk": 1,
+      "total_chunks": 3,
+      "embedding_ready": true
+    },
+    {
+      "path": "topics/software-engineering/IndyDevDan/2026-02-23_the-pi-coding-agent-the-only-real-claude-code-competitor_part-03.md",
+      "video_id": "f8cfH5XX-XU",
+      "word_count": 3440,
+      "chunk": 3,
+      "total_chunks": 3,
       "embedding_ready": true
     },
     {

@@ -1,17 +1,20 @@
 # Jarvis Activity Summary
 
-> Last sync: 2026-12-05 13:02 UTC
+> Last sync: 2026-12-05 22:40 UTC
 
 ## This Run
 
 | Metric | Value |
 |---|---|
-| New transcripts | 442 |
-| Total transcripts | 442 |
+| New transcripts | 445 |
+| Total transcripts | 445 |
 
 ### New Transcripts
 | Title | Channel | Topic |
 |---|---|---|
+| The Pi Coding Agent: The ONLY REAL Claude Code COMPETITOR | IndyDevDan | software-engineering |
+| The Pi Coding Agent: The ONLY REAL Claude Code COMPETITOR | IndyDevDan | software-engineering |
+| The Pi Coding Agent: The ONLY REAL Claude Code COMPETITOR | IndyDevDan | software-engineering |
 | How I Run 5 AI Coding Agents in Parallel | Elie Steinbock | ai-llms |
 | Anthropic killed Tool calling | AI Jason | ai-llms |
 | Codex Runs My Inbox Now | Every | ai-llms |
@@ -460,17 +463,17 @@
 | Topic | Transcripts | Channels |
 |---|---|---|
 | ai-llms | 253 | 96 |
-| software-engineering | 74 | 32 |
+| software-engineering | 77 | 32 |
 | business | 47 | 20 |
 | finance-investing | 43 | 18 |
 | hardware-homelab | 15 | 12 |
 | faith | 10 | 5 |
-| **Total** | **442** |  |
+| **Total** | **445** |  |
 
 ## Recent Activity (Last 7 Days)
 
 | Date | New |
 |---|---|
-| 2026-12-05 | 1 |
+| 2026-12-05 | 4 |
 | 2026-12-01 | 1 |
 
