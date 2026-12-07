@@ -4,7 +4,7 @@ title: "I didn't like OpenClaw so I built a better version"
 channel: "Chris Raroque"
 topic: "ai-llms"
 published_date: "2026-04-13"
-ingested_date: "2026-11-11"
+ingested_date: "2026-12-07"
 source: "youtube"
 youtube_url: "https://youtube.com/watch?v=3Rc4MlMJMNU"
 duration: 1031

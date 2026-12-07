@@ -1,6 +1,6 @@
 # Jarvis Activity Summary
 
-> Last sync: 2026-12-06 16:54 UTC
+> Last sync: 2026-12-07 01:49 UTC
 
 ## This Run
 
@@ -12,6 +12,7 @@
 ### New Transcripts
 | Title | Channel | Topic |
 |---|---|---|
+| I didn't like OpenClaw so I built a better version | Chris Raroque | ai-llms |
 | The Pi Coding Agent: The ONLY REAL Claude Code COMPETITOR | IndyDevDan | software-engineering |
 | The Pi Coding Agent: The ONLY REAL Claude Code COMPETITOR | IndyDevDan | software-engineering |
 | The Pi Coding Agent: The ONLY REAL Claude Code COMPETITOR | IndyDevDan | software-engineering |
@@ -140,7 +141,6 @@
 | If you're building with AI, watch this (System Design Overview) | Ras Mic | software-engineering |
 | If I rebuilt my Smart Home, I’d want THIS | Smart Home Solver | software-engineering |
 | I was building loops wrong... | AI Jason | software-engineering |
-| I didn't like OpenClaw so I built a better version | Chris Raroque | ai-llms |
 | I Tested Claude's New Managed Agents... What You Need To Know | Nate Herk | AI Automation | ai-llms |
 | I Spent a Year Replacing My Subscriptions. Here’s How. | Dammit Jeff | hardware-homelab |
 | I Spent a Year Replacing My Subscriptions. Here’s How. | Dammit Jeff | hardware-homelab |
@@ -474,6 +474,7 @@
 
 | Date | New |
 |---|---|
+| 2026-12-07 | 1 |
 | 2026-12-05 | 4 |
 | 2026-12-01 | 1 |
 
