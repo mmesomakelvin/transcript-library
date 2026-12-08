@@ -4,7 +4,7 @@ title: "The Correct Way to Use Claude Code Teams"
 channel: "AI LABS"
 topic: "ai-llms"
 published_date: "2026-02-09"
-ingested_date: "2026-11-11"
+ingested_date: "2026-12-08"
 source: "youtube"
 youtube_url: "https://youtube.com/watch?v=MSyWjPDrHJw"
 duration: 522

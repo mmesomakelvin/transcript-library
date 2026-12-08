@@ -1,6 +1,6 @@
 # Jarvis Activity Summary
 
-> Last sync: 2026-12-08 06:29 UTC
+> Last sync: 2026-12-08 20:10 UTC
 
 ## This Run
 
@@ -12,6 +12,7 @@
 ### New Transcripts
 | Title | Channel | Topic |
 |---|---|---|
+| The Correct Way to Use Claude Code Teams | AI LABS | ai-llms |
 | I didn't like OpenClaw so I built a better version | Chris Raroque | ai-llms |
 | The Pi Coding Agent: The ONLY REAL Claude Code COMPETITOR | IndyDevDan | software-engineering |
 | The Pi Coding Agent: The ONLY REAL Claude Code COMPETITOR | IndyDevDan | software-engineering |
@@ -85,7 +86,6 @@
 | The Easy Way to Design Top Tier Websites | Sajid | ai-llms |
 | The Easiest Way to Get Ahead With Claude Code | Simon Scrapes | ai-llms |
 | The Day I Realized My Job Would Replace Me in a Week | Paycheck To Portfolio | finance-investing |
-| The Correct Way to Use Claude Code Teams | AI LABS | ai-llms |
 | The Complete Agentic RAG Build: 8 Modules, 2+ Hours, Full Stack | The AI Automators | ai-llms |
 | The Complete Agentic RAG Build: 8 Modules, 2+ Hours, Full Stack | The AI Automators | ai-llms |
 | The Complete Agentic RAG Build: 8 Modules, 2+ Hours, Full Stack | The AI Automators | ai-llms |
@@ -474,6 +474,7 @@
 
 | Date | New |
 |---|---|
+| 2026-12-08 | 1 |
 | 2026-12-07 | 1 |
 | 2026-12-05 | 4 |
 | 2026-12-01 | 1 |
