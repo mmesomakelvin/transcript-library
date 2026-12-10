@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T10:01:50",
-  "total_files": 445,
+  "generated": "2026-12-10T02:34:22",
+  "total_files": 446,
   "total_chunks": 191,
   "files": [
     {
@@ -183,6 +183,14 @@
       "path": "topics/finance-investing/Benjamin/2026-03-06_ben-lost-everything---patreon-video.md",
       "video_id": "_wPSSUjpnPE",
       "word_count": 3048,
+      "chunk": null,
+      "total_chunks": null,
+      "embedding_ready": true
+    },
+    {
+      "path": "topics/finance-investing/Sajid/2024-07-10_the-easy-way-to-design-top-tier-websites.md",
+      "video_id": "qyomWr_C_jA",
+      "word_count": 2064,
       "chunk": null,
       "total_chunks": null,
       "embedding_ready": true
