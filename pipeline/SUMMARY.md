@@ -1,6 +1,6 @@
 # Jarvis Activity Summary
 
-> Last sync: 2026-12-16 20:54 UTC
+> Last sync: 2026-12-17 04:56 UTC
 
 ## This Run
 
@@ -12,6 +12,7 @@
 ### New Transcripts
 | Title | Channel | Topic |
 |---|---|---|
+| Prompt Engineering Is Dead. Context Engineering Is Dying. What Comes Next Changes Everything. | AI News & Strategy Daily | Nate B Jones | ai-llms |
 | The Easy Way to Design Top Tier Websites | Sajid | finance-investing |
 | The Correct Way to Use Claude Code Teams | AI LABS | ai-llms |
 | I didn't like OpenClaw so I built a better version | Chris Raroque | ai-llms |
@@ -114,7 +115,6 @@
 | SUCCESS DOESN'T COME BY CHANCE || DR. MYLES MUNROE | Munroe Recaps  | faith |
 | SQLite is 138x Slower Than This?! (Testing Stoolap) | Better Stack | software-engineering |
 | Recursive Model Improvement — Lee Robinson, Cursor, SpaceXAI | AI Engineer | ai-llms |
-| Prompt Engineering Is Dead. Context Engineering Is Dying. What Comes Next Changes Everything. | AI News & Strategy Daily | Nate B Jones | ai-llms |
 | Pi Agent + a Real Browser = This Is What Happened | Steel Browser | ai-llms |
 | OpenClaw vs. Claude for Running an Agent Team | Brian Casel | ai-llms |
 | OpenClaw Mission Control: SubAgents Team Management and Monitoring | DevsKingdom | software-engineering |
@@ -475,5 +475,6 @@
 
 | Date | New |
 |---|---|
+| 2026-12-17 | 1 |
 | 2026-12-10 | 1 |
 
