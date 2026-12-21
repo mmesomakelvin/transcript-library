@@ -1,17 +1,18 @@
 # Jarvis Activity Summary
 
-> Last sync: 2026-12-21 04:19 UTC
+> Last sync: 2026-12-21 17:42 UTC
 
 ## This Run
 
 | Metric | Value |
 |---|---|
-| New transcripts | 446 |
-| Total transcripts | 446 |
+| New transcripts | 447 |
+| Total transcripts | 447 |
 
 ### New Transcripts
 | Title | Channel | Topic |
 |---|---|---|
+| 7 new open source AI tools you need right now… | Fireship | ai-llms |
 | Prompt Engineering Is Dead. Context Engineering Is Dying. What Comes Next Changes Everything. | AI News & Strategy Daily | Nate B Jones | ai-llms |
 | The Easy Way to Design Top Tier Websites | Sajid | finance-investing |
 | The Correct Way to Use Claude Code Teams | AI LABS | ai-llms |
@@ -463,17 +464,18 @@
 
 | Topic | Transcripts | Channels |
 |---|---|---|
-| ai-llms | 253 | 96 |
+| ai-llms | 254 | 97 |
 | software-engineering | 77 | 32 |
 | business | 47 | 20 |
 | finance-investing | 44 | 19 |
 | hardware-homelab | 15 | 12 |
 | faith | 10 | 5 |
-| **Total** | **446** |  |
+| **Total** | **447** |  |
 
 ## Recent Activity (Last 7 Days)
 
 | Date | New |
 |---|---|
+| 2026-12-21 | 1 |
 | 2026-12-17 | 1 |
 

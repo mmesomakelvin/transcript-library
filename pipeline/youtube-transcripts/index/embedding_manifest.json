@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T04:19:57",
-  "total_files": 446,
+  "generated": "2026-12-21T17:42:23",
+  "total_files": 447,
   "total_chunks": 191,
   "files": [
     {
@@ -2823,6 +2823,14 @@
       "path": "topics/ai-llms/Business Insider/2026-01-24_why-owning-nothing-is-so-expensive.md",
       "video_id": "8AKn-zJMIwY",
       "word_count": 3705,
+      "chunk": null,
+      "total_chunks": null,
+      "embedding_ready": true
+    },
+    {
+      "path": "topics/ai-llms/Fireship/2026-03-12_7-new-open-source-ai-tools-you-need-right-now.md",
+      "video_id": "Xn-gtHDsaPY",
+      "word_count": 1404,
       "chunk": null,
       "total_chunks": null,
       "embedding_ready": true
