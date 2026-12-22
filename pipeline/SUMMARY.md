@@ -1,6 +1,6 @@
 # Jarvis Activity Summary
 
-> Last sync: 2026-12-22 11:05 UTC
+> Last sync: 2026-12-22 18:53 UTC
 
 ## This Run
 
@@ -12,6 +12,7 @@
 ### New Transcripts
 | Title | Channel | Topic |
 |---|---|---|
+| Codex Runs My Inbox Now | Every | ai-llms |
 | 7 new open source AI tools you need right now… | Fireship | ai-llms |
 | Prompt Engineering Is Dead. Context Engineering Is Dying. What Comes Next Changes Everything. | AI News & Strategy Daily | Nate B Jones | ai-llms |
 | The Easy Way to Design Top Tier Websites | Sajid | finance-investing |
@@ -22,7 +23,6 @@
 | The Pi Coding Agent: The ONLY REAL Claude Code COMPETITOR | IndyDevDan | software-engineering |
 | How I Run 5 AI Coding Agents in Parallel | Elie Steinbock | ai-llms |
 | Anthropic killed Tool calling | AI Jason | ai-llms |
-| Codex Runs My Inbox Now | Every | ai-llms |
 | Booming Jobs Report, Plummeting Market: What's Going On? | ITK With Cathie Wood | ARK Invest | finance-investing |
 | I Turn My Paycheck Into Cash Flow (Here’s How) | Paycheck To Portfolio | finance-investing |
 | mattpocock/skills: A complete AI Coding workflow, end-to-end | Matt Pocock | ai-llms |
@@ -476,6 +476,7 @@
 
 | Date | New |
 |---|---|
+| 2026-12-22 | 1 |
 | 2026-12-21 | 1 |
 | 2026-12-17 | 1 |
 
