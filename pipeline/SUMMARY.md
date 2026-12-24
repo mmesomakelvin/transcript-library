@@ -1,6 +1,6 @@
 # Jarvis Activity Summary
 
-> Last sync: 2026-12-23 18:49 UTC
+> Last sync: 2026-12-24 00:02 UTC
 
 ## This Run
 
@@ -12,6 +12,7 @@
 ### New Transcripts
 | Title | Channel | Topic |
 |---|---|---|
+| The Day I Realized My Job Would Replace Me in a Week | Paycheck To Portfolio | finance-investing |
 | Codex Runs My Inbox Now | Every | ai-llms |
 | 7 new open source AI tools you need right now… | Fireship | ai-llms |
 | Prompt Engineering Is Dead. Context Engineering Is Dying. What Comes Next Changes Everything. | AI News & Strategy Daily | Nate B Jones | ai-llms |
@@ -88,7 +89,6 @@
 | The End of .env Files as We Know Them | Better Stack | ai-llms |
 | The Easy Way to Design Top Tier Websites | Sajid | ai-llms |
 | The Easiest Way to Get Ahead With Claude Code | Simon Scrapes | ai-llms |
-| The Day I Realized My Job Would Replace Me in a Week | Paycheck To Portfolio | finance-investing |
 | The Complete Agentic RAG Build: 8 Modules, 2+ Hours, Full Stack | The AI Automators | ai-llms |
 | The Complete Agentic RAG Build: 8 Modules, 2+ Hours, Full Stack | The AI Automators | ai-llms |
 | The Complete Agentic RAG Build: 8 Modules, 2+ Hours, Full Stack | The AI Automators | ai-llms |
@@ -476,6 +476,7 @@
 
 | Date | New |
 |---|---|
+| 2026-12-24 | 1 |
 | 2026-12-22 | 1 |
 | 2026-12-21 | 1 |
 | 2026-12-17 | 1 |

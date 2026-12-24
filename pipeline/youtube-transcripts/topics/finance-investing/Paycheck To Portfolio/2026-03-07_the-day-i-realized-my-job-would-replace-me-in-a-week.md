@@ -4,7 +4,7 @@ title: "The Day I Realized My Job Would Replace Me in a Week"
 channel: "Paycheck To Portfolio"
 topic: "finance-investing"
 published_date: "2026-03-07"
-ingested_date: "2026-11-11"
+ingested_date: "2026-12-24"
 source: "youtube"
 youtube_url: "https://youtube.com/watch?v=_Xrgh31JsJc"
 duration: 962
