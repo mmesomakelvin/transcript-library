@@ -1,6 +1,6 @@
 # Jarvis Activity Summary
 
-> Last sync: 2026-12-26 14:48 UTC
+> Last sync: 2026-12-26 20:01 UTC
 
 ## This Run
 
@@ -12,6 +12,7 @@
 ### New Transcripts
 | Title | Channel | Topic |
 |---|---|---|
+| Claude Code's HIDDEN Agent Swarm (Better Than Kimi K2.5?) | Better Stack | ai-llms |
 | The Day I Realized My Job Would Replace Me in a Week | Paycheck To Portfolio | finance-investing |
 | Codex Runs My Inbox Now | Every | ai-llms |
 | 7 new open source AI tools you need right now… | Fireship | ai-llms |
@@ -222,7 +223,6 @@
 | Context Is Eating Software Development | AI Native Dev | ai-llms |
 | Clawdbot to Moltbot to OpenClaw: The 72 Hours That Broke Everything (The Full Breakdown) | AI News & Strategy Daily | Nate B Jones | ai-llms |
 | Claude Cowork Just Changed How You Do Marketing | Grace Leung | ai-llms |
-| Claude Code's HIDDEN Agent Swarm (Better Than Kimi K2.5?) | Better Stack | ai-llms |
 | Claude Code for Finance + The Global Memory Shortage: Doug O'Laughlin, SemiAnalysis | Latent Space | ai-llms |
 | Claude Code for Finance + The Global Memory Shortage: Doug O'Laughlin, SemiAnalysis | Latent Space | ai-llms |
 | Claude Code for Finance + The Global Memory Shortage: Doug O'Laughlin, SemiAnalysis | Latent Space | ai-llms |
@@ -476,6 +476,7 @@
 
 | Date | New |
 |---|---|
+| 2026-12-26 | 1 |
 | 2026-12-24 | 1 |
 | 2026-12-22 | 1 |
 | 2026-12-21 | 1 |
