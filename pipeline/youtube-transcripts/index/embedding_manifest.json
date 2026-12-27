@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T04:40:42",
-  "total_files": 447,
+  "generated": "2026-12-27T15:10:52",
+  "total_files": 448,
   "total_chunks": 191,
   "files": [
     {
@@ -343,6 +343,14 @@
       "path": "topics/business/GOSHEN/2026-02-07_how-to-discern-god-opportunities-vs-business-traps.md",
       "video_id": "27j9at9briI",
       "word_count": 3087,
+      "chunk": null,
+      "total_chunks": null,
+      "embedding_ready": true
+    },
+    {
+      "path": "topics/business/ARK Invest/2026-06-05_booming-jobs-report-plummeting-market-whats-going-on-itk-with-cathie-wood.md",
+      "video_id": "Z2M8sxjxxgE",
+      "word_count": 7163,
       "chunk": null,
       "total_chunks": null,
       "embedding_ready": true
